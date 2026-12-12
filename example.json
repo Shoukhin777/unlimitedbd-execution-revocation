@@ -1,0 +1,39 @@
+{
+  "operations": [
+    {
+      "action": "grant",
+      "resource": "demo",
+      "owner": "worker-a",
+      "epoch": 1
+    },
+    {
+      "action": "check",
+      "resource": "demo",
+      "owner": "worker-a",
+      "epoch": 1
+    },
+    {
+      "action": "revoke",
+      "resource": "demo",
+      "epoch": 1
+    },
+    {
+      "action": "check",
+      "resource": "demo",
+      "owner": "worker-a",
+      "epoch": 1
+    },
+    {
+      "action": "grant",
+      "resource": "demo",
+      "owner": "worker-b",
+      "epoch": 2
+    },
+    {
+      "action": "check",
+      "resource": "demo",
+      "owner": "worker-b",
+      "epoch": 2
+    }
+  ]
+}
